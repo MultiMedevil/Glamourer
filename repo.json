@@ -2,8 +2,8 @@
   {
     "Author": "Ottermandias",
     "Name": "Glamourer",
-    "Punchline": "Change and save appearance of players.",
-    "Description": "Adds functionality to change and store appearance of players, customization and equip. Requires Penumbra to be installed and activated to work. Can also add preview options to the Changed Items tab for Penumbra.",
+    "Punchline": "Change and save appearance of players. Unofficial build with Eorzea Collection import.",
+    "Description": "Unofficial fork build of Glamourer by Ottermandias, modified to import designs from Eorzea Collection links. Adds functionality to change and store appearance of players, customization and equip. Requires Penumbra to be installed and activated to work. Can also add preview options to the Changed Items tab for Penumbra.",
     "Tags": [
       "Appearance",
       "Glamour",
@@ -17,19 +17,20 @@
       "Character"
     ],
     "InternalName": "Glamourer",
-    "AssemblyVersion": "1.5.1.8",
-    "TestingAssemblyVersion": "1.5.2.9",
-    "RepoUrl": "https://github.com/Ottermandias/Glamourer",
+    "AssemblyVersion": "1.7.1.4",
+    "TestingAssemblyVersion": "1.7.1.4",
+    "RepoUrl": "https://github.com/MultiMedevil/Glamourer",
     "ApplicableVersion": "any",
-    "DalamudApiLevel": 14,
-    "TestingDalamudApiLevel": 14,
+    "DalamudApiLevel": 15,
+    "TestingDalamudApiLevel": 15,
     "IsHide": "False",
     "IsTestingExclusive": "False",
     "DownloadCount": 1,
-    "LastUpdate": 1618608322,
-    "DownloadLinkInstall": "https://github.com/Ottermandias/Glamourer/releases/download/1.5.1.8/Glamourer.zip",
-    "DownloadLinkUpdate": "https://github.com/Ottermandias/Glamourer/releases/download/1.5.1.8/Glamourer.zip",
-    "DownloadLinkTesting": "https://github.com/Ottermandias/Glamourer/releases/download/testing_1.5.2.9/Glamourer.zip",
-    "IconUrl": "https://raw.githubusercontent.com/Ottermandias/Glamourer/main/images/icon.png"
+    "LastUpdate": 1798218017,
+    "DownloadLinkInstall": "https://raw.githubusercontent.com/MultiMedevil/Glamourer/claude/busy-euler-5ff3gg/dist/Glamourer.zip",
+    "DownloadLinkUpdate": "https://raw.githubusercontent.com/MultiMedevil/Glamourer/claude/busy-euler-5ff3gg/dist/Glamourer.zip",
+    "DownloadLinkTesting": "https://raw.githubusercontent.com/MultiMedevil/Glamourer/claude/busy-euler-5ff3gg/dist/Glamourer.zip",
+    "IconUrl": "https://raw.githubusercontent.com/Ottermandias/Glamourer/main/images/icon.png",
+    "MinimumDalamudVersion": "15.0.0.2"
   }
 ]

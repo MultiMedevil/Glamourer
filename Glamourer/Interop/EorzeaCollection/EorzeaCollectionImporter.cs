@@ -17,7 +17,7 @@ namespace Glamourer.Interop.EorzeaCollection;
 public sealed class EorzeaCollectionException(string message, Exception? inner = null) : Exception(message, inner);
 
 /// <summary> Creates designs from glamours published on Eorzea Collection. </summary>
-public sealed class EorzeaCollectionImporter : IScopedService, IDisposable
+public sealed class EorzeaCollectionImporter : IService, IDisposable
 {
     /// <summary> The gear obtained from a glamour. Slots not contained in the glamour are not applied. </summary>
     public readonly record struct Result(DesignData Data, EquipFlag Equip, BonusItemFlag Bonus, int Count);
