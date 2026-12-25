@@ -1,6 +1,7 @@
 ﻿using Glamourer.Config;
 using Glamourer.Designs;
 using Glamourer.Events;
+using Glamourer.Interop.EorzeaCollection;
 using Glamourer.Services;
 using ImSharp;
 using Luna;
@@ -17,7 +18,8 @@ public sealed class DesignFileSystemDrawer : FileSystemDrawer<DesignFileSystemCa
 
     public DesignFileSystemDrawer(MessageService messager, DesignFileSystem fileSystem, DesignManager manager, DesignConverter converter,
         Configuration config,
-        DesignApplier designApplier, DesignChanged designChanged, DesignColors designColors)
+        DesignApplier designApplier, DesignChanged designChanged, DesignColors designColors,
+        EorzeaCollectionImporter eorzeaCollection)
         : base(messager, fileSystem, new DesignFilter(config))
     {
         Manager       = manager;
@@ -32,10 +34,10 @@ public sealed class DesignFileSystemDrawer : FileSystemDrawer<DesignFileSystemCa
             config.Save();
         }), -100);
 
-        Footer.Buttons.AddButton(new NewDesignButton(manager),                           1000);
-        Footer.Buttons.AddButton(new ImportDesignButton(converter, manager),             900);
-        Footer.Buttons.AddButton(new DuplicateDesignButton(fileSystem, manager),         800);
-        Footer.Buttons.AddButton(new DeleteSelectionButton(fileSystem, manager, config), -100);
+        Footer.Buttons.AddButton(new NewDesignButton(manager),                                 1000);
+        Footer.Buttons.AddButton(new ImportDesignButton(converter, manager, eorzeaCollection), 900);
+        Footer.Buttons.AddButton(new DuplicateDesignButton(fileSystem, manager),               800);
+        Footer.Buttons.AddButton(new DeleteSelectionButton(fileSystem, manager, config),       -100);
 
         SortMode = Config.SortMode;
         OnRenameChanged(Config.ShowRename, default);
